@@ -1,0 +1,218 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <title>Contact</title>
+
+  <!-- Icons -->
+  <link rel="stylesheet"
+        href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.1/css/all.min.css">
+
+  <!-- Main CSS -->
+  <link rel="stylesheet" href="css/style.css">
+
+  <style>
+    .contact-form, .message-box {
+      max-width: 650px;
+      margin: auto;
+    }
+
+    .contact-form label {
+      display: block;
+      margin-bottom: 6px;
+      font-weight: 600;
+      color: #c7d2fe;
+    }
+
+    .contact-form input,
+    .contact-form textarea {
+      width: 100%;
+      padding: 12px;
+      margin-bottom: 16px;
+      border-radius: 10px;
+      border: none;
+      background: #020617;
+      color: #e5e7eb;
+    }
+
+    .radio-group {
+      margin-bottom: 18px;
+    }
+
+    .radio-group label {
+      margin-right: 20px;
+    }
+
+    .contact-form button {
+      width: 100%;
+      padding: 14px;
+      border-radius: 30px;
+      border: none;
+      background: linear-gradient(90deg, #a78bfa, #22d3ee);
+      font-weight: 600;
+      cursor: pointer;
+    }
+
+    .social-buttons {
+      text-align: center;
+      margin-top: 20px;
+    }
+
+    .social-buttons a {
+      display: inline-block;
+      margin: 10px;
+      padding: 12px 20px;
+      border-radius: 30px;
+      text-decoration: none;
+      font-weight: 600;
+      color: white;
+    }
+
+    .whatsapp {
+      background: #25D366;
+    }
+
+    .linkedin {
+      background: #0A66C2;
+    }
+
+    .message-box {
+      margin-top: 40px;
+    }
+
+    .msg-card {
+      background: #020617;
+      padding: 18px;
+      border-radius: 15px;
+      margin-bottom: 15px;
+      box-shadow: 0 10px 25px rgba(0,0,0,0.6);
+    }
+
+    .msg-card small {
+      color: #94a3b8;
+    }
+  </style>
+</head>
+
+<body>
+
+<!-- NAVBAR -->
+ <nav class="navbar">
+  <h2 class="logo">
+    <i class="fa-solid fa-laptop-code"></i> Rethikaa Ramesh
+  </h2>
+
+  <ul>
+    <li>
+      <a href="index.html">
+        <i class="fa-solid fa-house"></i> Home
+      </a>
+    </li>
+
+    <li>
+      <a href="about.html">
+        <i class="fa-solid fa-user"></i> About
+      </a>
+    </li>
+
+    <li>
+      <a href="skills.html">
+        <i class="fa-solid fa-brain"></i> Skills
+      </a>
+    </li>
+
+    <li>
+      <a href="dashboard.html">
+        <i class="fa-solid fa-gauge-high"></i> Dashboard
+      </a>
+    </li>
+
+    <li>
+      <a href="projects.html">
+        <i class="fa-solid fa-folder-open"></i> Projects
+      </a>
+    </li>
+
+    <li>
+      <a href="certificates.html">
+        <i class="fa-solid fa-certificate"></i> Certificates
+      </a>
+    </li>
+
+    <li>
+      <a href="contact.html">
+        <i class="fa-solid fa-envelope"></i> Contact
+      </a>
+    </li>
+  </ul>
+</nav>
+<!-- CONTACT SECTION -->
+<section class="section">
+
+  <h1>Contact Me</h1>
+
+  <!-- CONTACT FORM -->
+  <form class="card contact-form" id="contactForm">
+
+    <label>Full Name</label>
+    <input type="text" id="name" required>
+
+    <label>Email</label>
+    <input type="email" id="email" required>
+
+    <div class="purpose-group">
+  <p class="purpose-title">Purpose</p>
+
+  <div class="radio-group aligned">
+    <label class="radio-item">
+      <input type="radio" name="purpose" value="Project">
+      <span>Project</span>
+    </label>
+
+    <label class="radio-item">
+      <input type="radio" name="purpose" value="Internship">
+      <span>Internship</span>
+    </label>
+
+    <label class="radio-item">
+      <input type="radio" name="purpose" value="Query">
+      <span>Query</span>
+    </label>
+  </div>
+</div>
+
+
+
+
+
+    <label>Message</label>
+    <textarea rows="4" id="message"></textarea>
+
+    <button type="submit">
+      <i class="fa-solid fa-paper-plane"></i> Send Message
+    </button>
+
+    <p id="contactMsg" style="text-align:center; margin-top:10px;"></p>
+  </form>
+
+  <!-- SOCIAL BUTTONS -->
+  <div class="social-buttons">
+    <a class="whatsapp" href="https://wa.me/9361703926" target="_blank">
+      <i class="fa-brands fa-whatsapp"></i> WhatsApp
+    </a>
+
+    <a class="linkedin"
+       href="https://www.linkedin.com/in/rethikaa-ramesh-a6179632b?utm_source=share&utm_campaign=share_via&utm_content=profile&utm_medium=android_app"
+       target="_blank">
+      <i class="fa-brands fa-linkedin"></i> LinkedIn
+    </a>
+  </div>
+
+  <!-- MESSAGE DISPLAY -->
+  <div class="message-box" id="messageBox"></div>
+
+</section>
+
+<script src="js/script.js"></script>
+</body>
+</html>
